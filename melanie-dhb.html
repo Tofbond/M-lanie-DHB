@@ -46,6 +46,15 @@
     box-shadow:0 10px 30px rgba(0,0,0,.4);
   }
   .player iframe{display:block;width:100%;border:0}
+  .new-badge{
+    display:inline-flex;align-items:center;gap:7px;
+    margin:0 auto 10px;padding:5px 14px;border-radius:999px;
+    background:linear-gradient(90deg,var(--accent),var(--accent-2));
+    color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.14em;
+    text-transform:uppercase;
+  }
+  .new-badge::before{content:"✦";font-size:.85rem}
+  .new-wrap{text-align:center;margin-bottom:4px}
   .eyebrow{
     text-align:center;text-transform:uppercase;letter-spacing:.18em;
     font-size:.72rem;color:var(--muted);margin-bottom:16px;
@@ -86,6 +95,11 @@
     <img class="avatar" src="logo-melanie-dhb.png" alt="Melanie-DHB Deep Heart Beat">
     <h1>Melanie-DHB</h1>
     <p class="bio">Mélanie DHB, chanteuse-compositrice, offre des moments intenses mêlant émotion et énergie. Elle explore pop-rock, variété, chanson française, blues et country, avec des messages de résilience.</p>
+
+    <div class="new-wrap"><span class="new-badge">Nouveauté</span></div>
+    <div class="player">
+      <iframe title="deezer-widget" src="https://widget.deezer.com/widget/dark/track/4433539041" height="300" allowtransparency="true" allow="encrypted-media; clipboard-write" loading="lazy"></iframe>
+    </div>
 
     <div class="player">
       <iframe title="deezer-widget" src="https://widget.deezer.com/widget/dark/track/2211461637" height="300" allowtransparency="true" allow="encrypted-media; clipboard-write" loading="lazy"></iframe>
