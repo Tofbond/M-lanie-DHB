@@ -66,16 +66,22 @@
     box-shadow:0 10px 30px rgba(0,0,0,.4);
   }
   .player iframe{display:block;width:100%;border:0}
+  /* zone média élargie : déborde du conteneur 440px */
+  .media{
+    width:92vw;max-width:760px;
+    margin-left:50%;transform:translateX(-50%);
+    margin-bottom:30px;
+  }
   .clip{
-    position:relative;margin:0 auto 20px;border-radius:12px;overflow:hidden;
+    position:relative;margin:0 auto 16px;border-radius:12px;overflow:hidden;
     box-shadow:0 10px 30px rgba(0,0,0,.4);aspect-ratio:16/9;
   }
   .clip iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .tracks{
-    display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:30px;
+    display:grid;grid-template-columns:1fr 1fr;gap:16px;
   }
   .tracks .player{margin:0}
-  @media (max-width:420px){.tracks{grid-template-columns:1fr}}
+  @media (max-width:520px){.tracks{grid-template-columns:1fr}}
   .new-badge{
     display:inline-flex;align-items:center;gap:7px;
     margin:0 auto 10px;padding:5px 14px;border-radius:999px;
@@ -127,16 +133,17 @@
     <p class="bio">Mélanie DHB, chanteuse-compositrice, offre des moments intenses mêlant émotion et énergie. Avec un univers et une identité alternative, elle explore la pop, le rock, le blues et le dance floor avec des sonorités hybrides. Elle délivre des messages de résilience.</p>
 
     <div class="new-wrap"><span class="new-badge">Nouveauté</span></div>
-    <div class="clip">
-      <iframe src="https://www.youtube.com/embed/Pfw1kOJbRSU" title="Clip vidéo — Melanie-DHB" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-    </div>
-
-    <div class="tracks">
-      <div class="player">
-        <iframe title="deezer-widget" src="https://widget.deezer.com/widget/dark/track/4433539041" height="300" allowtransparency="true" allow="encrypted-media; clipboard-write" loading="lazy"></iframe>
+    <div class="media">
+      <div class="clip">
+        <iframe src="https://www.youtube.com/embed/Pfw1kOJbRSU" title="Clip vidéo — Melanie-DHB" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
       </div>
-      <div class="player">
-        <iframe title="deezer-widget" src="https://widget.deezer.com/widget/dark/track/2211461637" height="300" allowtransparency="true" allow="encrypted-media; clipboard-write" loading="lazy"></iframe>
+      <div class="tracks">
+        <div class="player">
+          <iframe title="deezer-widget" src="https://widget.deezer.com/widget/dark/track/4433539041" height="300" allowtransparency="true" allow="encrypted-media; clipboard-write" loading="lazy"></iframe>
+        </div>
+        <div class="player">
+          <iframe title="deezer-widget" src="https://widget.deezer.com/widget/dark/track/2211461637" height="300" allowtransparency="true" allow="encrypted-media; clipboard-write" loading="lazy"></iframe>
+        </div>
       </div>
     </div>
 
